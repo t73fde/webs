@@ -1,4 +1,4 @@
-golang.org/x/text v0.44.0 h1:YItdp/mQNGnsmrgpcdA5yQ3bnRxCfo/Tj/iByGW9GGo=
-golang.org/x/text v0.44.0/go.mod h1:S4FR1waQ9LbjQTls97SyRjDaUUVkaM+cXwwuG/G+MwY=
-t73f.de/r/zero v0.0.0-20261120142731-89fa49aed03e h1:G7VJHOh5XexfF6AkbFfpO23r/zgN1T+dPr2TH/58E1o=
-t73f.de/r/zero v0.0.0-20261120142731-89fa49aed03e/go.mod h1:ISPyHzfcSmyVVJj1uTfzJW0QVGuuFS456+gT7p2zAsY=
+golang.org/x/text v0.45.0 h1:cld7bVBlRl50y3P0xk8sJHwwJGrV9w1Nl2dBJV9SHvs=
+golang.org/x/text v0.45.0/go.mod h1:HyjXI45nxFL2/k49Jgo8aVuS9htpab6JRFtRaNntmaU=
+t73f.de/r/zero v0.0.0-20261222165209-f6592c020bdd h1:0DUNvAWlTMpbiDLyHh+Lt+V8I3cqHSdKwI4t2pnbVFE=
+t73f.de/r/zero v0.0.0-20261222165209-f6592c020bdd/go.mod h1:OXaLzAP60VQ396u+SXrvjJaBo/NDKUtLFcu5ip+JpYM=
